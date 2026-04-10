@@ -70,6 +70,19 @@ test.describe("🛒 E-Commerce Full Flow @e2e @regression", () => {
     console.log("✅ Products verified");
   });
 
+  test("Login and verify products visible @smoke @auth", async ({ page }) => {
+    console.log("🧪 Test 2: Login and verify products...");
+
+    await loginPage.goto();
+    await loginPage.login(process.env.USERNAMES, process.env.PASSWORDS);
+    
+    await productsPage.verifyProduct("Sauce Labs Backpack");
+    await productsPage.verifyProduct("Sauce Labs Bike Light");
+    
+    console.log("✅ Products verified");
+  });
+
+
   test("Add single item and checkout @regression @cart", async ({ page }) => {
     console.log("🧪 Test 3: Single item checkout...");
 
