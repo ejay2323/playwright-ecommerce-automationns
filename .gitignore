@@ -1,0 +1,25 @@
+# TODO: Create .gitignore file with these contents
+
+# Node modules
+node_modules/
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Screenshots and videos
+screenshots/
+videos/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
